@@ -64,6 +64,13 @@
       "type": "CMD",
       "imgSrc": "./img/tools_css_show_viewport-content.jpg",
       "url": "javascript:(function()%7B(function()%7B%0A%20%20const%20css%20%3D%20%60%0A%20%20%20%20.guide-grid-column-overlay%20%7B%0A%20%20%20%20%20%20z-index%3A%209999%3B%0A%20%20%20%20%20%20pointer-events%3A%20none%3B%0A%20%20%20%20%20%20position%3A%20fixed%3B%0A%20%20%20%20%20%20top%3A%200%3B%0A%20%20%20%20%20%20left%3A%200%3B%0A%20%20%20%20%20%20width%3A%20100vw%3B%0A%20%20%20%20%20%20height%3A%20100vh%3B%0A%20%20%20%20%20%20background%3A%20transparent%3B%0A%20%20%20%20%7D%0A%20%20%20%20.guide-grid-column%7B%0A%20%20%20%20%20%20z-index%3A%209999%3B%0A%20%20%20%20%20%20pointer-events%3A%20none%3B%0A%20%20%20%20%20%20position%3A%20absolute%3B%0A%20%20%20%20%20%20top%3A%200%3B%0A%20%20%20%20%20%20left%3A%2050%25%3B%0A%20%20%20%20%20%20transform%3A%20translateX(-50%25)%3B%0A%20%20%20%20%20%20width%3A%20calc(var(--asus-column-width-12))%3B%0A%20%20%20%20%20%20height%3A%20100%25%3B%0A%20%20%20%20%20%20pointer-events%3A%20none%3B%0A%20%20%20%20%20%20z-index%3A%2010%3B%0A%20%20%20%20%20%20background%3A%20transparent%3B%0A%20%20%20%20%20%20background-image%3A%20repeating-linear-gradient(to%20right%2C%20%2300ffff%200px%2C%20%2300ffff%201px%2C%20transparent%201px%2C%20transparent%20calc((100%25%20-%201px)%20%2F%2012))%3B%0A%20%20%20%20%7D%0A%20%20%60%3B%0A%20%20%2F%2F%20%E6%8F%92%E5%85%A5%20style%0A%20%20const%20styleEl%20%3D%20document.createElement('style')%3B%0A%20%20styleEl.type%20%3D%20'text%2Fcss'%3B%0A%20%20styleEl.appendChild(document.createTextNode(css))%3B%0A%20%20document.head.appendChild(styleEl)%3B%0A%0A%20%20%2F%2F%20%E5%BB%BA%E7%AB%8B%20overlay%20%E5%AE%B9%E5%99%A8%0A%20%20const%20overlay%20%3D%20document.createElement('div')%3B%0A%20%20overlay.className%20%3D%20'guide-grid-column-overlay'%3B%0A%0A%20%20%2F%2F%20%E5%BB%BA%E7%AB%8B%E5%85%A7%E5%B1%A4%20column%0A%20%20const%20column%20%3D%20document.createElement('div')%3B%0A%20%20column.className%20%3D%20'guide-grid-column'%3B%0A%0A%20%20%2F%2F%20%E6%8F%92%E5%85%A5%20column%20%E5%88%B0%20overlay%EF%BC%8C%E5%86%8D%E6%8F%92%E5%85%A5%20overlay%20%E5%88%B0%20body%0A%20%20overlay.appendChild(column)%3B%0A%20%20document.body.appendChild(overlay)%3B%0A%7D)()%3B%7D)()%3B"
+    },
+    {
+      "name": "[odin] Remove Watermark",
+      "category": "CSS",
+      "type": "CMD",
+      "imgSrc": "./img/tool_odin_remove_water_marker.png",
+      "url": "javascript:(()=>{const id='bookmarklet-hide-last-div';let s=document.getElementById(id);if(s){s.remove()}else{s=document.createElement('style');s.id=id;s.textContent='body > div:last-child{opacity:0!important;pointer-events:none!important}';document.head.appendChild(s)}})()"
     }
   ],
   "AEM": [
